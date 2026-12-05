@@ -1,0 +1,12 @@
+{
+  "name": "monipix-unblur-image",
+  "version": "1.0.0",
+  "description": "Apply optical sharpening filters to blurry photos, text, receipts, documents, and portraits with before/after Laplacian sharpness metrics using Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://unblur-image.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
