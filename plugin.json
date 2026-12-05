@@ -1,0 +1,18 @@
+{
+  "name": "monipix-unblur-image",
+  "displayName": "Monipix: Unblur Image",
+  "version": "1.0.0",
+  "description": "Apply optical sharpening filters to blurry photos, text, receipts, documents, and portraits with before/after Laplacian sharpness metrics using Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/",
+  "repository": "https://github.com/monipix/ai-image-unblur-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Apply text_document_crisp optical sharpening to this attached receipt photo",
+    "Sharpen this blurry portrait photo with portrait_detail mode and balanced strength",
+    "List all 5 optical unblur modes and explain which one fits blurry text"
+  ]
+}
